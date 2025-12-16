@@ -123,7 +123,9 @@ namespace Course_Management_Project
             Console.ForegroundColor = ConsoleColor.DarkRed;
             Console.WriteLine(" Exit");
             Console.ResetColor();
+
             bool running = true;
+            
             while (running)
             {
 
